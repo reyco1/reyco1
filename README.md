@@ -15,6 +15,7 @@ Here's what I'm working on at [Welby Health](https://welbyhealth.com/), plus the
 
 | Repo | What it does | Get it |
 | --- | --- | --- |
+| [numbers-with-sources](https://github.com/reyco1/numbers-with-sources) | Checks that every number an agent reports matches the source it cited. Small demo with made-up data. | Repo |
 | [claude-aso-plugin](https://github.com/reyco1/claude-aso-plugin) | App Store Optimization agent. Keyword research, metadata checks, review replies and rank tracking. | Plugin |
 | [nestjs-stripe](https://github.com/reyco1/nestjs-stripe) | NestJS module for Stripe one-time payments and subscriptions. | [npm](https://www.npmjs.com/package/@reyco1/nestjs-stripe) |
 | [nestjs-firebase](https://github.com/reyco1/nestjs-firebase) | Firebase Admin, auth guard and Firestore for NestJS. | [npm](https://www.npmjs.com/package/@reyco1/nestjs-firebase) |
