@@ -28,6 +28,12 @@ Here's what I'm working on at [Welby Health](https://welbyhealth.com/), plus the
 - [Everyone at my company has AI employees now](https://medium.com/@rey_welby/everyone-at-my-company-has-ai-employees-now-46b9937bdedd)
 - More [guides for engineering leaders](https://reyco.me/guides) and posts on [Medium](https://medium.com/@rey_welby)
 
+### Work with me
+
+I take a few advisory and fractional CTO clients in healthcare and AI. Details at [reyco.me/work-with-me](https://reyco.me/work-with-me).
+
+Founders and recruiters are welcome to reach out: hello@reyco.me
+
 ### Find me
 
 [reyco.me](https://reyco.me) · [LinkedIn](https://www.linkedin.com/in/reyco1/) · [npm](https://www.npmjs.com/~reyco1) · hello@reyco.me
